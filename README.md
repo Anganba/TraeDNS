@@ -87,8 +87,8 @@ Built and tested on **Ubuntu Server 24.04 LTS** using **Docker Compose**, all se
 ### 2️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/Anganba/dns-traefik-lab.git
-cd dns-traefik-lab
+git clone https://github.com/Anganba/TraeDNS.git
+cd TraeDNS
 ```
 
 ---
@@ -172,11 +172,13 @@ sudo ./deploy.sh status
 
 ### The usage of the deploy script:
 ```
-Usage: ./deploy.sh {up|down|restart|status}
-  up       Start all services
-  down     Stop and remove all services
-  restart  Restart all services
-  status   Show running containers and health info  
+Usage: sudo ./deploy.sh {up|down|restart|status} [cloudflare|namecheap]
+
+Examples:
+  ./deploy.sh up                 # Start stack using Cloudflare (default)
+  ./deploy.sh up namecheap       # Start stack using Namecheap
+  ./deploy.sh restart cloudflare # Restart stack using Cloudflare
+  ./deploy.sh status             # Show running containers 
 ```
 
 ## 🌐 Access Services
