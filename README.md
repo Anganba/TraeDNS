@@ -98,6 +98,9 @@ cd TraeDNS
 You can use either **Cloudflare** *(default)* or **Namecheap**.
 
 #### **For Cloudflare** (`Traefik/.env.cloudflare`)
+```bash
+sudo nano Traefik/.env.cloudflare
+```
 ```env
 PROVIDER=cloudflare
 ACME_EMAIL=info@yourdomain
@@ -105,6 +108,9 @@ CF_DNS_API_TOKEN=your_cloudflare_api_token
 ```
 
 #### **For Namecheap** (`Traefik/.env.namecheap`)
+```bash
+sudo nano Traefik/.env.namecheap
+```
 ```env
 PROVIDER=namecheap
 ACME_EMAIL=info@yourdomain
